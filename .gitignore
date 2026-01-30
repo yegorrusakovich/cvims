@@ -1,0 +1,95 @@
+# Dependencies
+*.mk
+*.dep
+
+# Prerequisites
+*.d
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Build dirs
+[O, o]bj/
+[B, b]in/
+[B, b]uild*/
+[R, r]elease/
+[D, d]ebug/
+.cache/
+temp/
+tmp/
+Testing/
+
+.clangd
+CMakeCache.txt
+CMakeFiles/
+.venv/
+compile_commands.json
+
+# Build directories and binary files
+build/
+out/
+out/coverage/*
+cmake-build-*/
+conan-cache/
+
+# User spesific settings
+CMakeUserPresets.json
+
+# IDE files
+.vs/
+.idea/
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.bak
+*.swp
+*~
+_ReSharper*
+*.log
+
+# OS Generated Files
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.Trash-*
+$RECYCLE.BIN/
+.TemporaryItems
+ehthumbs.db
+Thumbs.db
+
+**/sdkconfig
+**/sdkconfig.old
+
+# dependencies
+**/dependencies.lock
+**/managed_components/**
+
+
