@@ -1,0 +1,10 @@
+idf_component_register(
+SRCS
+  "camera.cpp"
+  "pipeline.cpp"
+  "otsu.cpp"
+INCLUDE_DIRS
+  "include"
+REQUIRES
+  esp32-camera
+)

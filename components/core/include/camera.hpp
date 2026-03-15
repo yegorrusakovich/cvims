@@ -22,7 +22,7 @@ class Camera {
 };
 
 struct FrameGuard {
-  FrameGuard(Camera& cam) : cam_{cam} { cam_.RetriveFrame(); }
+  FrameGuard(Camera & cam) : cam_{cam} { cam_.RetriveFrame(); }
   bool Have() const { return cam_.HaveFrame(); }
   Frame Get() const { return cam_.GetFrame(); }
   ~FrameGuard() { cam_.FreeFrame(); }

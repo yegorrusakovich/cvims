@@ -1,11 +1,10 @@
 #ifndef CVIMS_FRAME_H_
 #define CVIMS_FRAME_H_
-
 #include <cstdint>
+#include <span>
 
 struct Frame {
-  std::uint8_t* buff;
-  std::size_t len;
+  std::span <std::uint8_t> data;
   std::size_t width;
   std::size_t height;
 };

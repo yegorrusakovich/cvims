@@ -1,1 +1,6 @@
-idf_component_register(SRC_DIRS "." PRIV_REQUIRES spi_flash fatfs INCLUDE_DIRS ".")
+idf_component_register(
+SRCS
+  "main.cpp"
+PRIV_REQUIRES
+  core
+INCLUDE_DIRS ".")

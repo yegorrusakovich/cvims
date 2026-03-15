@@ -61,8 +61,8 @@ bool Camera::HaveFrame() const { return curr_frame_ != nullptr; }
 namespace {
 Frame ToFrame(camera_fb_t const & fb) {
   return {
-      .buff = fb.buf, .len = fb.len, .width = fb.width, .height = fb.height};
-}
+    .data{fb.buf, fb.len}, .width = fb.width, .height = fb.height};
+  }
 }  // namespace
 
 Frame Camera::GetFrame() const { return ToFrame(*curr_frame_); }
